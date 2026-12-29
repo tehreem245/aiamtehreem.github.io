@@ -199,7 +199,7 @@
     .timeline-highlights li::before { content: '▶'; position: absolute; left: 0; color: var(--accent-primary); font-size: 0.65rem; top: 0.45rem; }
 
     /* Projects grid */
-    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 3rem; margin-top: 2rem; }
+    .projects-grid { display: grid; align-items: start; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 3rem; margin-top: 2rem; }
     .project-card {
       background: rgba(26,26,46,0.6); border-radius: 20px; padding: 2rem;
       position: relative; overflow: hidden;
@@ -281,9 +281,12 @@
     @keyframes pulse { 0%,100% { opacity: 0.4; } 50% { opacity: 1; } }
 
     @media (max-width: 768px) {
-      .navbar { padding: 1rem; }
-      .navbar-links { gap: 1rem; }
-      .navbar-links a { padding: 0.3rem 0.8rem; font-size: 0.9rem; }
+      .navbar { padding: 0.75rem 0.5rem; flex-direction: column; gap: 0.4rem; }
+      .navbar-brand { font-size: 1.2rem; }
+      .navbar-links { gap: 0.1rem; }
+      .navbar-links a { padding: 0.3rem 0.5rem; font-size: 0.8rem; }
+      .section { scroll-margin-top: 5rem; }
+      .hero { height: auto; min-height: 100vh; padding: 7rem 0 3rem; }
       .projects-grid { grid-template-columns: 1fr; gap: 2rem; }
       .timeline::before { left: 1rem; }
       .timeline-item, .timeline-item:nth-child(odd) { flex-direction: column; padding-left: 2.5rem; }
@@ -339,7 +342,7 @@
         <span class="hero-tag">Real-time Multiplayer</span>
         <span class="hero-tag">AI Bots</span>
         <span class="hero-tag">Blockchain</span>
-        <span class="hero-tag">4+ Years</span>
+        <span class="hero-tag">3+ Years</span>
       </div>
       <p class="hero-description">
         Crafting immersive, high-performance mobile games across iOS and Android.
@@ -358,16 +361,16 @@
   <div class="stats-bar">
     <div class="stats-inner">
       <div class="stat-item">
-        <div class="stat-number">4+</div>
+        <div class="stat-number">3+</div>
         <div class="stat-label">Years Experience</div>
       </div>
       <div class="stat-item">
-        <div class="stat-number">4+</div>
+        <div class="stat-number">7+</div>
         <div class="stat-label">Games Shipped</div>
       </div>
       <div class="stat-item">
-        <div class="stat-number">2</div>
-        <div class="stat-label">Companies</div>
+        <div class="stat-number">1M+</div>
+        <div class="stat-label">Downloads (Pastry Mania)</div>
       </div>
       <div class="stat-item">
         <div class="stat-number">40%</div>
@@ -409,8 +412,8 @@
         <div class="timeline-dot"></div>
         <div class="timeline-content">
           <div class="timeline-company">IDEOFUZION PVT. LTD</div>
-          <div class="timeline-role">Unity Developer</div>
-          <div class="timeline-date">2023 – Sep 2025</div>
+          <div class="timeline-role">Software Game Engineer</div>
+          <div class="timeline-date">Jul 2023 – Sep 2025</div>
           <div class="timeline-tags">
             <span class="timeline-tag">Unity 2D/3D</span>
             <span class="timeline-tag">PlayFab</span>
@@ -419,7 +422,7 @@
             <span class="timeline-tag">AppLovin</span>
           </div>
           <ul class="timeline-highlights">
-            <li>Shipped multiple mobile games including Pixel Paddle on Google Play &amp; App Store</li>
+            <li>Shipped 6+ mobile games, including Pastry Mania (1M+ downloads) and Pixel Paddle</li>
             <li>Integrated monetization: Unity Ads, Vungle, AppLovin, TopOn mediation</li>
             <li>Reduced APK size by 40% via Asset Bundles &amp; Play Asset Delivery</li>
             <li>Implemented Solana blockchain SDK for in-game asset transfers</li>
@@ -436,6 +439,29 @@
   <section class="section" id="projects">
     <h2 class="section-title">FEATURED GAMES</h2>
     <div class="projects-grid">
+
+      <!-- Pastry Mania -->
+      <div class="project-card featured">
+        <div class="featured-badge">1M+ DOWNLOADS</div>
+        <div class="project-header">
+          <div class="project-icon">🧁</div>
+          <div>
+            <h3 class="project-title">Pastry Mania</h3>
+            <div class="project-company">Ideofuzion · Google Play · 4.1★</div>
+          </div>
+        </div>
+        <p class="project-description">
+          Match-3 puzzle game with over 1 million downloads on Google Play.
+          I built its level missions, boosters, ads, and in-app purchases.
+        </p>
+        <ul class="project-features">
+          <li>Level missions</li>
+          <li>Boosters</li>
+          <li>Ads integration</li>
+          <li>In-app purchases</li>
+        </ul>
+        <a href="https://play.google.com/store/apps/details?id=com.timuzsolutions.pastrymania&hl=en" target="_blank" class="play-button">▶ PLAY NOW</a>
+      </div>
 
       <!-- Queen Wars -->
       <div class="project-card featured">
@@ -461,13 +487,12 @@
           <li>Agile sprint-based delivery with cross-functional team</li>
         </ul>
         <div class="project-images portrait">
-          <img src="preview.webp" alt="Stadium Entrance" class="project-image" />
-          <img src="preview-2.webp" alt="Match Preview" class="project-image" />
-          <img src="preview-3.webp" alt="Merchandise Stalls" class="project-image" />
-          <img src="preview-4.webp" alt="Merchandise Stalls" class="project-image" />
+          <img src="preview.webp" alt="Queen Wars screenshot 1" class="project-image" />
+          <img src="preview-2.webp" alt="Queen Wars screenshot 2" class="project-image" />
+          <img src="preview-3.webp" alt="Queen Wars screenshot 3" class="project-image" />
+          <img src="preview-4.webp" alt="Queen Wars screenshot 4" class="project-image" />
         </div>
         <a href="https://play.google.com/store/apps/details?id=com.leia.queenwars" target="_blank" class="play-button">▶ PLAY NOW</a>
-      </div>
       </div>
 
       <!-- Pixel Paddle -->
@@ -505,7 +530,7 @@
           <div class="project-icon">🎮</div>
           <div>
             <h3 class="project-title">Color &amp; Number</h3>
-            <div class="project-company">Ideofuzion · Google Play</div>
+            <div class="project-company">Ideofuzion · Google Play · 500K+ downloads</div>
           </div>
         </div>
         <p class="project-description">
@@ -520,9 +545,9 @@
           <li>Balanced difficulty progression system</li>
         </ul>
         <div class="project-images">
-          <img src="color-number-1.png" alt="Game Screenshot 1" class="project-image" />
-          <img src="color-number-2.png" alt="Game Screenshot 2" class="project-image" />
-          <img src="color-number-3.png" alt="Game Screenshot 3" class="project-image" />
+          <img src="color-number-1.png" alt="Color &amp; Number screenshot 1" class="project-image" />
+          <img src="color-number-2.png" alt="Color &amp; Number screenshot 2" class="project-image" />
+          <img src="color-number-3.png" alt="Color &amp; Number screenshot 3" class="project-image" />
         </div>
         <a href="https://play.google.com/store/apps/details?id=com.bigcodegames.uno.king&hl=en" target="_blank" class="play-button">▶ PLAY NOW</a>
       </div>
@@ -639,9 +664,8 @@
         Whether you need a skilled Unity engineer or have an exciting project in mind, I'm ready to level up your game!
       </p>
       <div class="contact-links">
-        <a href="mailto:tehreem.fatimaa28@gmail.com" class="contact-link">✉ EMAIL ME</a>
-        <a href="https://linkedin.com" target="_blank" class="contact-link">in LINKEDIN</a>
-        <a href="https://github.com" target="_blank" class="contact-link">⌥ GITHUB</a>
+        <a href="mailto:aiamtehreemfatima@gmail.com" class="contact-link">✉ EMAIL ME</a>
+        <a href="https://www.linkedin.com/in/tehreem-fatima-65b278194" target="_blank" rel="noopener" class="contact-link">in LINKEDIN</a>
       </div>
     </div>
   </section>
